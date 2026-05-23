@@ -917,7 +917,7 @@ https://airtel.rkdyiptv.workers.dev/live/2707.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/3788.m3u8
 
 Justice Central 168
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | JUSTICE CENTRAL" tvg-logo="" group-title="https://yt3.googleusercontent.com/m0ZxFFn7gr55cGe8kCUHpKABOlNSjIxPMV7UhfP2-hIdRxeVRveL63Oeapw5JkfuEVlpplqa=s900-c-k-c0x00ffffff-no-rj", JUSTICE CENTRAL HD
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | JUSTICE CENTRAL" tvg-logo="https://yt3.googleusercontent.com/m0ZxFFn7gr55cGe8kCUHpKABOlNSjIxPMV7UhfP2-hIdRxeVRveL63Oeapw5JkfuEVlpplqa=s900-c-k-c0x00ffffff-no-rj" group-title="", JUSTICE CENTRAL HD
 https://airtel.rkdyiptv.workers.dev/live/5420.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/7358.m3u8
 
@@ -1022,7 +1022,7 @@ https://airtel.rkdyiptv.workers.dev/live/5405.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=475433
 
 Hallmark Family 189
-#EXTINF:-1 tvg-id="hallmarkfamily.us" tvg-name="HALLMARK FAMILY HD" tvg-logo="" group-title="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWuzik0Quy1plPW4N4iQQZ_pmTKeZaRIY-Rg&s",HALLMARK FAMILY HD
+#EXTINF:-1 tvg-id="hallmarkfamily.us" tvg-name="HALLMARK FAMILY HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWuzik0Quy1plPW4N4iQQZ_pmTKeZaRIY-Rg&s" group-title="",HALLMARK FAMILY HD
 https://yupptv.rkdyiptv.workers.dev/live/3140.m3u8
 
 FX Movie Channel 190

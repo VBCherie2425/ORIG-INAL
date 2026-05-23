@@ -32,7 +32,7 @@ https://yupptv.rkdyiptv.workers.dev/live/3384.m3u8
 https://iptv.852851.xyz/ch/522dc852809a29da8ebbe673856af9ac/master.m3u8
 
 ION (WPXN)3
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-logo="", ION
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://logodix.com/logo/451821.png" group-logo="", ION
 http://192.168.1.61:5004/auto/v31.1
 http://204.12.231.10/service/scripts/1pmisgtv/isg.php?id=20000472&type=stream.m3u8
 http://origin.thetvapp.to/hls/IONTVEast/index.m3u8
@@ -166,7 +166,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476759
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476806
 
 CNN 25
-#EXTINF:-1 tvg-id="cnn.us" tvg-name="CNN 4K" tvg-logo="" group-title="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", CNN HD
+#EXTINF:-1 tvg-id="cnn.us" tvg-name="CNN 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="", CNN HD
 https://yupptv.rkdyiptv.workers.dev/live/3539.m3u8
 https://airtel.rkdyiptv.workers.dev/live/22.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=481650
@@ -242,7 +242,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476839
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=7018
 
 TNT 37
-#EXTINF:-1 tvg-id="I138.11164.schedulesdirect.org" tvg-name="TNT HD USA" tvg-logo="https://icon2.cleanpng.com/20180628/xxc/kisspng-tnt-logo-united-states-television-turner-broadcast-tnt-5b35aa587f3874.3012759515302436725211.jpg" group-title="",TNT HD
+#EXTINF:-1 tvg-id="I138.11164.schedulesdirect.org" tvg-name="TNT HD USA" tvg-logo="https://logodix.com/logo/294092.png" group-title="",TNT HD
 https://yupptv.rkdyiptv.workers.dev/live/1177.m3u8
 https://airtel.rkdyiptv.workers.dev/live/117.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=235
@@ -261,7 +261,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476823
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=232
 
 FX 40
-#EXTINF:-1 tvg-id="fx.us" tvg-name="FX HD USA" tvg-logo="" group-title="",FX HD
+#EXTINF:-1 tvg-id="fx.us" tvg-name="FX HD USA" tvg-logo="https://logodix.com/logo/2108550.png" group-title="",FX HD
 https://yupptv.rkdyiptv.workers.dev/live/1904.m3u8
 https://airtel.rkdyiptv.workers.dev/live/83.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5740
@@ -506,37 +506,37 @@ WZME StoryTV 85
 http://192.168.1.61:5004/auto/v33.7
 
 WalkTV 86
-#EXTINF:-1 channel-id="16.2" channel-number="16.2" tvg-name="WalkTV", WalkTV
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://pbs.twimg.com/profile_images/436146816552165377/ELt2cD2B_400x400.jpeg" group-logo="", WalkTV
 http://192.168.1.61:5004/auto/v16.2
 
 MSG 87
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/vXQVsQyYmwP8oAjUTD3yUqI94qWpikhxanua1PnUss8.png" group-logo="", MSG
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKq-xhWoDeKCNsWMB7QQGZ2UwQlDhtmmzN8Q&s" group-logo="", MSG
 http://192.168.1.61:5004/au
 
 MSGSN 88
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/vXQVsQyYmwP8oAjUTD3yUqI94qWpikhxanua1PnUss8.png" group-logo="", MSGSN
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Msg-sportsnet.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-logo="", MSGSN
 http://192.168.1.61:5004/
 
 RT NEWS 89
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/vXQVsQyYmwP8oAjUTD3yUqI94qWpikhxanua1PnUss8.png" group-logo="", RTNews
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/RT_America_Logo.png" group-logo="", RTNews
 http://maxotts.maxdigitaltv.com/x-media/C81/master.m3u8
 
 AL JAZEERA NEWS 90
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/vXQVsQyYmwP8oAjUTD3yUqI94qWpikhxanua1PnUss8.png" group-logo="", AL Jazeera News
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJYEnzhoxTdC3TtX6b395jsRaFEZlS_8RGUA&s" group-logo="", AL Jazeera News
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 
 WION NEWS 91
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/vXQVsQyYmwP8oAjUTD3yUqI94qWpikhxanua1PnUss8.png" group-logo="", Wion News
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/WION_news_Logo.svg/960px-WION_news_Logo.svg.png" group-logo="", Wion News
 https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
 
 Hallmark 92
-#EXTINF:-1 tvg-id="5743" tvg-logo="https://i.ibb.co/VWVcf4t5/RKDYIPTV.jpg" group-title="",HALLMARK HD
+#EXTINF:-1 tvg-id="5743" tvg-logo="https://logodix.com/logo/452588.png" group-title="",HALLMARK HD
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5743
 https://airtel.rkdyiptv.workers.dev/live/115.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1191.m3u8
 
 Hallmark Mystery 93
-#EXTINF:-1 tvg-id="5744" tvg-logo="https://i.ibb.co/VWVcf4t5/RKDYIPTV.jpg" group-title="",HALLMARK MOVIES AND MYSTERIES HD
+#EXTINF:-1 tvg-id="5744" tvg-logo="https://logodix.com/logo/285984.png" group-title="",HALLMARK MOVIES AND MYSTERIES HD
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5744
 https://airtel.rkdyiptv.workers.dev/live/2301.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2107.m3u8
@@ -575,7 +575,7 @@ https://yupptv.rkdyiptv.workers.dev/live/1179.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=732
 
 AWSN 100
-#EXTINF:-1 channel-id="18.4" channel-number="18.4" tvg-name="AWSN", AWSN
+#EXTINF:-1 tvg-id="171" tvg-logo="https://media.licdn.com/dms/image/v2/D560BAQHj6jgR0aduNw/company-logo_200_200/company-logo_200_200/0/1732991470541/all_women_s_sports_network_logo?e=2147483647&v=beta&t=vJMlg1Lxnc8QnxS80hlXQCkPYdJFQWgU9tNZc6ESU1o" group-title="",AWSN
 http://192.168.1.61:5004/auto/v18.4
 
 BBC America 101
@@ -586,7 +586,7 @@ https://airtel.rkdyiptv.workers.dev/live/1882.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1002.m3u8
 
 Newsmax 102
-#EXTINF:-1 tvg-id="5657" tvg-logo="https://i.ibb.co/VWVcf4t5/RKDYIPTV.jpg" group-title="",NEWSMAX
+#EXTINF:-1 tvg-id="5657" tvg-logo="https://logodix.com/logo/2063358.jpg" group-title="",NEWSMAX
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5657
 https://airtel.rkdyiptv.workers.dev/live/2048.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2959.m3u8
@@ -614,7 +614,7 @@ https://airtel.rkdyiptv.workers.dev/live/1880.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2587.m3u8
 
 C-SPAN 3 107
-#EXTINF:-1 tvg-id="477161" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/73872.png" group-title="", C-SPAN 3 HD
+#EXTINF:-1 tvg-id="477161" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCVnR4zEXk_3vGBoBdWLjgTu-Zgaiu1L7_A&s" group-title="", C-SPAN 3 HD
 http://flashvpn.nl:8080/play/JqTAWLB7k5TVOBv2I7AjFDqvjezaMpEjAUuIpZtFp3vKUpdgQ4BDD1-AH3oMskYy/ts
 
 Charge! 108
@@ -628,11 +628,11 @@ http://192.168.1.61:5004/auto/v4.2
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=477165
 
 Localish (HD Only) 110
-#EXTINF:-1 tvg-id="477165" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/73876.jpg" group-title="", Localish
+#EXTINF:-1 tvg-id="477165" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/Localish_Logo.png" group-title="", Localish
 http://192.168.1.61:5004/auto/v7.2
 
 BUSTED 111
-#EXTINF:-1 channel-id="31.7" channel-number="31.7" tvg-name="BUSTED", BUSTED
+#EXTINF:-1 tvg-id="477165" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwGvZcONykdZa6CIi9R3algUn9j65O9j3Qdw&s" group-title="", BUSTED
 http://192.168.1.61:5004/auto/v31.7
 
 Start TV 112
@@ -641,7 +641,7 @@ http://192.168.1.61:5004/auto/v2.2
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=477865
 
 MOVIES! 113
-#EXTINF:-1 channel-id="5.2" channel-number="5.2" tvg-name="Movies!",5.2 Movies!
+#EXTINF:-1 tvg-id="477865" tvg-logo="https://yt3.googleusercontent.com/2lPfaR6mf_lPRJNRL811z2frDVUyMU0CZf-gOZoos8afCtDmY6Ttl3i914ZoGBPz4aMO4f394JY=s900-c-k-c0x00ffffff-no-rj" group-title="", Movies!
 http://192.168.1.61:5004/auto/v5.2
 
 Antenna TV 114
@@ -650,23 +650,23 @@ http://192.168.1.61:5004/auto/v11.2
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=477157
 
 C-SPAN 2 115
-#EXTINF:-1 tvg-id="184" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/184.png" group-title="",C-SPAN 2 HD
+#EXTINF:-1 tvg-id="184" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/184.png" group-title="", C-SPAN 2 HD
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=184
 
 MYSTERY TV 116
-#EXTINF:-1 channel-id="63.2" channel-number="63.2" tvg-name="MYSTERY", MYSTERY
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | THE WORD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/1280px-ION_Mystery_logo.svg.png" group-title="", MYSTERY
 http://192.168.1.61:5004/auto/v63.2
 
 Word Network 117
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | THE WORD" tvg-logo="" group-title="",THE WORD
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | THE WORD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/TWN_LOGO_1.png" group-title="",THE WORD NETWORK
 https://yupptv.rkdyiptv.workers.dev/live/7385.m3u8
 
 Outlaw 118
-#EXTINF:-1 channel-id="48.4" channel-number="48.4" tvg-name="Outlaw", Outlaw
+#EXTINF:-1 tvg-id="184" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQa6ZHa1_S6M4GxCwzZF2TY8WJOH4UtXb1g&s" group-title="",Outlaw
 http://192.168.1.61:5004/auto/v48.4
 
 MVSGLD 119
-#EXTINF:-1 channel-id="41.2" channel-number="41.2" tvg-name="MVSGLD", MVSGLD
+#EXTINF:-1 tvg-id="184" tvg-logo="https://play-lh.googleusercontent.com/xcLE5Sy6Tx9tL1D1-ikFNHcmVj90HJifGXvMmfwcSIV-m_xTuwiDmISGnYHYUnMqXBc" group-title="",MVSGLD
 http://192.168.1.61:5004/auto/v41.2
 
 Discovery Family Channel 120
@@ -676,19 +676,19 @@ https://airtel.rkdyiptv.workers.dev/live/1895.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1814.m3u8
 
 Nickelodeon 121
-#EXTINF:-1 tvg-id="nickelodeon.us" tvg-name="NICKELODEON US" tvg-logo="" group-title="",NICKELODEON HD
+#EXTINF:-1 tvg-id="nickelodeon.us" tvg-name="NICKELODEON US" tvg-logo="https://logodix.com/logo/1990183.jpg" group-title="",NICKELODEON HD
 https://airtel.rkdyiptv.workers.dev/live/229.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1184.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5703
 
 Nicktoons TV 122
-#EXTINF:-1 tvg-id="nicktoons.us" tvg-name="NICKTOON US HD" tvg-logo="" group-title="",NICKTOON HD
+#EXTINF:-1 tvg-id="nicktoons.us" tvg-name="NICKTOON US HD" tvg-logo="https://logodix.com/logo/1280211.png" group-title="",NICKTOONS HD
 https://airtel.rkdyiptv.workers.dev/live/237.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5705
 https://yupptv.rkdyiptv.workers.dev/live/326.m3u8
 
 Nick Jr. 123
-#EXTINF:-1 tvg-id="nickjr.us" tvg-name="NICK JR US 4K" tvg-logo="" group-title="",NICK JR HD
+#EXTINF:-1 tvg-id="nickjr.us" tvg-name="NICK JR US 4K" tvg-logo="https://logodix.com/logo/603672.png" group-title="",NICK JR HD
 https://airtel.rkdyiptv.workers.dev/live/226.m3u8
 
 Teen Nick 124
@@ -705,7 +705,7 @@ https://airtel.rkdyiptv.workers.dev/live/234.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1183.m3u8
 
 Disney Junior 126
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | DISNEY JUNIOR" tvg-logo="" group-title="",  DISNEY JUNIOR HD
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | DISNEY JUNIOR" tvg-logo="https://logodix.com/logo/47922.jpg" group-title="",  DISNEY JUNIOR HD
 https://airtel.rkdyiptv.workers.dev/live/5433.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1813.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5689
@@ -747,7 +747,7 @@ PBS Create (WLIW) 133
 http://192.168.1.61:5004/auto/v21.2
 
 Trinity Broadcasting Network 134
-#EXTINF:-1 tvg-id="I260.14767.schedulesdirect.org" tvg-name="TBN" tvg-logo="" group-title="",TBN
+#EXTINF:-1 tvg-id="I260.14767.schedulesdirect.org" tvg-name="TBN" tvg-logo="https://logodix.com/logo/1983506.jpg" group-title="",TBN
 https://yupptv.rkdyiptv.workers.dev/live/1457.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5444.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=477186
@@ -774,7 +774,7 @@ Jewish Broadcasting Service 138
 https://trn07.tulix.tv/shalomtv-pc/smil:shalomtv.smil/chunklist_w278260792_b1500000_t64NzIwcA==.m3u8
 
 Bounce 139
-#EXTINF:-1 channel-id="31.2" channel-number="31.2" tvg-name="Bounce", Bounce
+#EXTINF:-1 tvg-id="475060" tvg-logo="https://logodix.com/logo/1615289.png" group-title="",Bounce
 http://192.168.1.61:5004/auto/v31.2
 
 Heroes & Icons 140
@@ -788,7 +788,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=188
 https://airtel.rkdyiptv.workers.dev/live/1894.m3u8
 
 365 BLK 142
-#EXTINF:-1 channel-id="2.4" channel-number="2.4" tvg-name="365BLK", 365 BLK
+#EXTINF:-1 tvg-id="188" tvg-logo="https://static.wixstatic.com/media/093810_910ef4ab1a414c42b6a403ee48cc0b2e~mv2.png/v1/fill/w_209,h_157,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c9b69f_9c13da2a4323456e8caac1f6fafca113~mv2.png" group-title="",365 BLK
 http://192.168.1.61:5004/auto/v2.4
 
 GET 143
@@ -862,7 +862,7 @@ https://airtel.rkdyiptv.workers.dev/live/2615.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/3736.m3u8
 
 Nat Geo Wild 158
-#EXTINF:-1 tvg-id="I190.67331.schedulesdirect.org" tvg-name="NATIONAL GEO WILD HD USA" tvg-logo="" group-title="",NATIONAL GEO WILD HD
+#EXTINF:-1 tvg-id="I190.67331.schedulesdirect.org" tvg-name="NATIONAL GEO WILD HD USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/1280px-National_Geographic_Wild_logo.svg.png" group-title="",NAT GEO WILD HD
 https://yupptv.rkdyiptv.workers.dev/live/1245.m3u8
 https://airtel.rkdyiptv.workers.dev/live/66.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=220
@@ -905,7 +905,7 @@ Classic Arts Showcase 165
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 
 Cooking Channel 166
-#EXTINF:-1 tvg-id="I1709.71348.schedulesdirect.org" tvg-name="COOKING CHANNEL 4K" tvg-logo="" group-title="",COOKING CHANNEL HD
+#EXTINF:-1 tvg-id="I1709.71348.schedulesdirect.org" tvg-name="COOKING CHANNEL 4K" tvg-logo="https://cordcutting.com/wp-content/uploads/2022/01/Cooking-Channel-Logo.png" group-title="",COOKING CHANNEL HD
 https://airtel.rkdyiptv.workers.dev/live/49.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/360.m3u8
 
@@ -916,7 +916,7 @@ https://airtel.rkdyiptv.workers.dev/live/2707.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/3788.m3u8
 
 Justice Central 168
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | JUSTICE CENTRAL" tvg-logo="" group-title="", JUSTICE CENTRAL HD
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | JUSTICE CENTRAL" tvg-logo="" group-title="https://yt3.googleusercontent.com/m0ZxFFn7gr55cGe8kCUHpKABOlNSjIxPMV7UhfP2-hIdRxeVRveL63Oeapw5JkfuEVlpplqa=s900-c-k-c0x00ffffff-no-rj", JUSTICE CENTRAL HD
 https://airtel.rkdyiptv.workers.dev/live/5420.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/7358.m3u8
 
@@ -931,7 +931,7 @@ https://airtel.rkdyiptv.workers.dev/live/57.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1246.m3u8
 
 Investigation Discovery 171
-#EXTINF:-1 tvg-id="I192.65342.schedulesdirect.org" tvg-name="INVESTIGATION DISCOVERY 4K" tvg-logo="" group-title="",INVESTIGATION DISCOVERY HD
+#EXTINF:-1 tvg-id="I192.65342.schedulesdirect.org" tvg-name="INVESTIGATION DISCOVERY 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/1280px-InvestigationDiscoveryLogo2020.svg.png" group-title="",INVESTIGATION DISCOVERY HD
 https://airtel.rkdyiptv.workers.dev/live/59.m3u8
 
 Destination America 172
@@ -1015,23 +1015,23 @@ CMT 187
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=475084
 
 AXS 188
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | AXS" tvg-logo="" group-title="", AXS
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | AXS" tvg-logo="https://yt3.googleusercontent.com/o1TQsOxcVjGm1hJRrQ-hUwPUbsWNZlfxr7-L7Os_xU8X7U0n2vr5Tw19JiQoJER8xLuZ7zrk=s900-c-k-c0x00ffffff-no-rj" group-title="", AXS
 https://yupptv.rkdyiptv.workers.dev/live/7343.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5405.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=475433
 
 Hallmark Family 189
-#EXTINF:-1 tvg-id="hallmarkfamily.us" tvg-name="HALLMARK FAMILY HD" tvg-logo="" group-title="",HALLMARK FAMILY HD
+#EXTINF:-1 tvg-id="hallmarkfamily.us" tvg-name="HALLMARK FAMILY HD" tvg-logo="" group-title="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWuzik0Quy1plPW4N4iQQZ_pmTKeZaRIY-Rg&s",HALLMARK FAMILY HD
 https://yupptv.rkdyiptv.workers.dev/live/3140.m3u8
 
 FX Movie Channel 190
-#EXTINF:-1 tvg-id="fxm.us" tvg-name="FXM HD" tvg-logo="" group-title="",FXM HD
+#EXTINF:-1 tvg-id="fxm.us" tvg-name="FXM HD" tvg-logo="https://logodix.com/logo/1860176.jpg" group-title="",FXM HD
 https://yupptv.rkdyiptv.workers.dev/live/3172.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2299.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476828
 
 HDNet Movies 191
-#EXTINF:-1 tvg-id="hdnetmovies.us" tvg-name="HDNET MOVIES HD" tvg-logo="" group-title="",HDNET MOVIES HD
+#EXTINF:-1 tvg-id="hdnetmovies.us" tvg-name="HDNET MOVIES HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-rCo1oa_wdVLsAhwO61LL_4M49JxzRUqR_Q&s" group-title="",HDNET MOVIES HD
 https://yupptv.rkdyiptv.workers.dev/live/3169.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2291.m3u8
 
@@ -1054,14 +1054,14 @@ MTV Tr3s 195
 •
 •
 NBC Universo 197
-#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | NBC UNIVERSO HD" tvg-logo="" group-title="", UNIVERSO HD
+#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | NBC UNIVERSO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Universo_2017.svg" group-title="", UNIVERSO HD
 https://airtel.rkdyiptv.workers.dev/live/5936.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/7765.m3u8
 http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
 http://204.12.231.10/service/scripts/1pmisgtv/isg.php?id=20000456&type=stream.m3u8
 
 Galavisión 198/1006
-#EXTINF:-1 tvg-id="" tvg-name="GALAVISION" tvg-logo="" group-title="",GALAVISION
+#EXTINF:-1 tvg-id="" tvg-name="GALAVISION" tvg-logo="https://logodix.com/logo/2014669.jpg" group-title="",GALAVISION
 https://yupptv.rkdyiptv.workers.dev/live/1997.m3u8
 https://airtel.rkdyiptv.workers.dev/live/993.m3u8
 
@@ -1090,31 +1090,31 @@ https://airtel.rkdyiptv.workers.dev/live/2687.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/3768.m3u8
 
 MSG Sportsnet 88/204
-#EXTINF:-1 tvg-id="msgsnplus.us" tvg-name="MSGSN HD" tvg-logo="" group-title="",MSGSN
+#EXTINF:-1 tvg-id="msgsnplus.us" tvg-name="MSGSN HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Msg-sportsnet.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="",MSGSN
 https://yupptv.rkdyiptv.workers.dev/live/3771.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2690.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=738
 
 Sports Overflow 1 90/205
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | FLOW SPORTS" tvg-logo="" group-title="",FLOW SPORTS
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | FLOW SPORTS" tvg-logo="https://s.yimg.com/uu/api/res/1.2/_85KgjR1Et9CbJS.QCmq8g--~B/aD0zNDg7dz01MTI7YXBwaWQ9eXRhY2h5b24-/http://globalfinance.zenfs.com/images/US_AFTP_MarketWire_XHTML/TN-100788_flowsports_original.jpg" group-title="",FLOW SPORTS
 https://airtel.rkdyiptv.workers.dev/live/5386.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/7324.m3u8
 
 Sports Overflow 2 206
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | FLOW SPORTS 2" tvg-logo="" group-title="", FLOW SPORTS 2
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | FLOW SPORTS 2" tvg-logo="https://s.yimg.com/uu/api/res/1.2/_85KgjR1Et9CbJS.QCmq8g--~B/aD0zNDg7dz01MTI7YXBwaWQ9eXRhY2h5b24-/http://globalfinance.zenfs.com/images/US_AFTP_MarketWire_XHTML/TN-100788_flowsports_original.jpg" group-title="", FLOW SPORTS 2
 https://airtel.rkdyiptv.workers.dev/live/5387.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/7325.m3u8
 •
 •
 •
 ESPN 36/210
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | ESPN CARIBBEAN" tvg-logo="" group-title="",ESPN
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | ESPN CARIBBEAN" tvg-logo="https://logodix.com/logo/48284.png" group-title="",ESPN
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476839
 https://yupptv.rkdyiptv.workers.dev/live/7327.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5389.m3u8
 
 ESPN2 35/211
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | ESPN 2 CARIBBEAN" tvg-logo="" group-title="", ESPN 2
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | ESPN 2 CARIBBEAN" tvg-logo="https://logodix.com/logo/313652.png" group-title="", ESPN 2
 https://yupptv.rkdyiptv.workers.dev/live/7328.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5390.m3u8
 •
@@ -1124,19 +1124,19 @@ https://airtel.rkdyiptv.workers.dev/live/5390.m3u8
 •
 •
 FOX Sports 1 99/213
-#EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FOX SPORTS1 HD" tvg-logo="" group-title="",FOX SPORTS1
+#EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FOX SPORTS1 HD" tvg-logo="https://logodix.com/logo/571185.jpg" group-title="",FS1
 https://yupptv.rkdyiptv.workers.dev/live/1179.m3u8
 https://airtel.rkdyiptv.workers.dev/live/253.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=732
 
 FOX Sports 214
-#EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FOX SPORTS2 HD" tvg-logo="" group-title="",FOX SPORTS2
+#EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FOX SPORTS2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/FS2_logo_2015.svg/1280px-FS2_logo_2015.svg.png" group-title="",FS2
 https://yupptv.rkdyiptv.workers.dev/live/1168.m3u8
 https://airtel.rkdyiptv.workers.dev/live/252.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=733
 
 CBS Sports Network 215
-#EXTINF:-1 tvg-id="I158.59250.schedulesdirect.org" tvg-name="CBS SN 4K" tvg-logo="" group-title="",CBS SN 4K
+#EXTINF:-1 tvg-id="I158.59250.schedulesdirect.org" tvg-name="CBS SN 4K" tvg-logo="https://images.sidearmdev.com/convert?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fundsports.com%2Fimages%2F2012%2F1%2F31%2FSKJNJXRWMJBJPXM.20120131203716.jpg&type=webp" group-title="",CBSSN
 https://airtel.rkdyiptv.workers.dev/live/277.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=855
 
@@ -1147,7 +1147,7 @@ https://airtel.rkdyiptv.workers.dev/live/257.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2069.m3u8
 
 ESPNU 217
-#EXTINF:-1 tvg-id="476957" tvg-logo="https://i.ibb.co/VWVcf4t5/RKDYIPTV.jpg" group-title="",ESPN U
+#EXTINF:-1 tvg-id="476957" tvg-logo="https://logodix.com/logo/1086806.jpg" group-title="",ESPNU
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476957
 https://airtel.rkdyiptv.workers.dev/live/256.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2070.m3u8
@@ -1172,14 +1172,14 @@ https://yupptv.rkdyiptv.workers.dev/live/2459.m3u8
 
 
 NHL Network 223/268
-#EXTINF:-1 tvg-id="826" tvg-logo="https://i.ibb.co/VWVcf4t5/RKDYIPTV.jpg" group-title="",NHL NETWORK
+#EXTINF:-1 tvg-id="826" tvg-logo="https://logodix.com/logo/47557.png" group-title="",NHL NETWORK
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=826
 https://yupptv.rkdyiptv.workers.dev/live/1195.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=475498
 https://airtel.rkdyiptv.workers.dev/live/272.m3u8
 
 The Golf Channel 224
-#EXTINF:-1 tvg-id="I416.65384.schedulesdirect.org" tvg-name="NBC GOLF HD" tvg-logo="" group-title="",NBC GOLF HD
+#EXTINF:-1 tvg-id="I416.65384.schedulesdirect.org" tvg-name="NBC GOLF HD" tvg-logo="https://assets.golfchannel.com/dims4/default/6da39d2/2147483647/strip/true/crop/304x171+0+3/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fb9%2F8521681bbea7ad8b97e57cdcc1f2%2Fnew-golf-channel-logo-304.jpg" group-title="",THE GOLF CHANNEL HD
 https://yupptv.rkdyiptv.workers.dev/live/1229.m3u8
 https://airtel.rkdyiptv.workers.dev/live/279.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=472382
@@ -1207,19 +1207,19 @@ https://airtel.rkdyiptv.workers.dev/live/5976.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/7805.m3u8
 
 TUDN 229
-#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | TUDN HD" tvg-logo="" group-title="",TUDN HD
+#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | TUDN HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="",TUDN HD
 https://yupptv.rkdyiptv.workers.dev/live/7804.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5975.m3u8
 
 beIN Sports en Español 230/1070
-#EXTINF:-1 tvg-id="476852" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/73565.png" group-title="",BEIN SPORTS SPANISH
+#EXTINF:-1 tvg-id="476852" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgQI_NSYNGp4XcVq-aqD6Wmrw4JFHRo66HLQ&s" group-title="",BEIN SPORTS SPANISH
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476852
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476810
 https://airtel.rkdyiptv.workers.dev/live/2585.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2656.m3u8
 
 beIN Sports 231
-#EXTINF:-1 tvg-id="476851" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/73564.png" group-title="",BEIN SPORTS USA
+#EXTINF:-1 tvg-id="476851" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/73564.png" group-title="",BEIN SPORTS
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476851
 https://airtel.rkdyiptv.workers.dev/live/2212.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/3036.m3u8
@@ -1236,7 +1236,7 @@ https://airtel.rkdyiptv.workers.dev/live/2842.m3u8
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 
 Willow 239
-#EXTINF:-1 tvg-id="I712.68605.schedulesdirect.org" tvg-name="WILLOW HD" tvg-logo="" group-title="",WILLOW HD
+#EXTINF:-1 tvg-id="I712.68605.schedulesdirect.org" tvg-name="WILLOW HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDCssT7cuAKw99MEBAzMss5iEzEiDvXz9Cww&s" group-title="",WILLOW HD
 https://yupptv.rkdyiptv.workers.dev/live/900.m3u8
 https://airtel.rkdyiptv.workers.dev/live/6283.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2027.m3u8
@@ -1265,7 +1265,7 @@ Sportsman Channel 242
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=473381
 
 Racer 243
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | MAV TV" tvg-logo="" group-title="", MAV TV
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | MAV TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVR7_T0PwXjd1-ZPWwFOvnhMs6KSOx1qJgmQ&s" group-title="", MAV TV
 https://yupptv.rkdyiptv.workers.dev/live/7355.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5417.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=882
@@ -1292,13 +1292,13 @@ https://yupptv.rkdyiptv.workers.dev/live/3562.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476958
 
 BTN 247
-#EXTINF:-1 tvg-id="850" tvg-logo="https://i.ibb.co/VWVcf4t5/RKDYIPTV.jpg" group-title="",BTN
+#EXTINF:-1 tvg-id="850" tvg-logo="https://logodix.com/logo/2069639.jpg" group-title="",BTN
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=850
 https://airtel.rkdyiptv.workers.dev/live/280.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1011.m3u8
 
 ACC Network 248
-#EXTINF:-1 tvg-id="accnetwork.us" tvg-name="ACC NETWORK 4K" tvg-logo="" group-title="", ACC NETWORK HD
+#EXTINF:-1 tvg-id="accnetwork.us" tvg-name="ACC NETWORK 4K" tvg-logo="https://logodix.com/logo/1753715.jpg" group-title="", ACC NETWORK HD
 https://yupptv.rkdyiptv.workers.dev/live/6767.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/6768.m3u8
 https://airtel.rkdyiptv.workers.dev/live/3966.m3u8
@@ -1308,103 +1308,103 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=9030
 
 
 NHL Center Ice 254 1
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 254
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 1
 https://airtel.rkdyiptv.workers.dev/live/4989.m3u8
 
 NHL Center Ice 255 2
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 255
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 2
 https://airtel.rkdyiptv.workers.dev/live/4990.m3u8
 
 NHL Center Ice 256 3
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 256
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 3
 https://airtel.rkdyiptv.workers.dev/live/4991.m3u8
 
 NHL Center Ice 257 4
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 257
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 4
 https://airtel.rkdyiptv.workers.dev/live/4992.m3u8
 
 NHL Center Ice 258 5
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 258
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 5
 https://airtel.rkdyiptv.workers.dev/live/4993.m3u8
 
 NHL Center Ice 259 6
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 259
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 6
 https://airtel.rkdyiptv.workers.dev/live/4994.m3u8
 
 NHL Center Ice 260 7
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 261
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 7
 https://airtel.rkdyiptv.workers.dev/live/4995.m3u8
 
 NHL Center Ice 261 8
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 262
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 8
 https://airtel.rkdyiptv.workers.dev/live/4996.m3u8
 
 NHL Center Ice 262 9
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 263
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 9
 https://airtel.rkdyiptv.workers.dev/live/4997.m3u8
 
 NHL Center Ice 263 10
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 264
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 10
 https://airtel.rkdyiptv.workers.dev/live/4998.m3u8
 
 NHL Center Ice 264 11
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 265
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 11
 https://airtel.rkdyiptv.workers.dev/live/4999.m3u8
 
 NHL Center Ice 265 12
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 266
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 12
 https://airtel.rkdyiptv.workers.dev/live/5000.m3u8
 
 NHL Center Ice 266 13
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 267
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/Pn3_ZxECk3qzfXYePg7u1mpnb4f6LS83qt_SBK4RKL0.png" group-logo="", NHL Center Ice 13
 https://airtel.rkdyiptv.workers.dev/live/5001.m3u8
 
 NHL Network 268
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/IAh5p6rdd41Q4X_tyue3_2ZN5rxJ7I2rttWNZy658DE.png" group-logo="", NHL Network 268
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://cdn2.titantv.com/IAh5p6rdd41Q4X_tyue3_2ZN5rxJ7I2rttWNZy658DE.png" group-logo="", NHL Network
 https://airtel.rkdyiptv.workers.dev/live/5002.m3u8
 
 NBA TV 269
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/1200px-NBA_TV.svg.png" group-title="",NBA TV 269
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="NBA TV" tvg-logo="https://logodix.com/logo/71322.jpg" group-title="",NBA TV
 http://212.102.60.231/NBA_TV/index.m3u8
 
 NBA League Pass 1 270
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 1 270
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 1
 https://airtel.rkdyiptv.workers.dev/live/5053.m3u8
 
 NBA League Pass 2 271
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 2 271
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 2
 https://airtel.rkdyiptv.workers.dev/live/5054.m3u8
 
 NBA League Pass 3 272
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 3 272
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 3
 https://airtel.rkdyiptv.workers.dev/live/5055.m3u8
 
 NBA League Pass 4 273
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 4 273
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 4
 https://airtel.rkdyiptv.workers.dev/live/5056.m3u8
 
 NBA League Pass 5 274
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 5 274
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 5
 https://airtel.rkdyiptv.workers.dev/live/5057.m3u8
 
 NBA League Pass 6 275
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 6 275
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 6
 https://airtel.rkdyiptv.workers.dev/live/5058.m3u8
 
 NBA League Pass 7 276
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 7 276
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 7
 https://airtel.rkdyiptv.workers.dev/live/5059.m3u8
 
 NBA League Pass 8 277
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 8 277
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 8
 https://airtel.rkdyiptv.workers.dev/live/5060.m3u8
 
 NBA League Pass 9 278
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 9 278
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 9
 https://airtel.rkdyiptv.workers.dev/live/5061.m3u8
 
 NBA League Pass 10 279
-#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 10 279
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="" tvg-logo="https://cdn.nba.com/manage/2024/09/NBA_League_Pass_horiz_onDkBkgd.png" group-title="",NBA League Pass 10
 https://airtel.rkdyiptv.workers.dev/live/5062.m3u8
 
 HBOMAX-MOVIES 1 HD 280
@@ -1498,31 +1498,31 @@ https://airtel.rkdyiptv.workers.dev/live/163.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1368.m3u8
 
 HBO Hits 302 IS NOW HBO 2 USA HD
-#EXTINF:-1 tvg-id="hbo2.us" tvg-name="HBO 2 USA HD" tvg-logo="" group-title="",HBO Hits
+#EXTINF:-1 tvg-id="hbo2.us" tvg-name="HBO 2 USA HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fc/HBOHits-ASIA.png" group-title="",HBO Hits
 https://yupptv.rkdyiptv.workers.dev/live/3107.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2265.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5745
 
 HBO Comedy 303
-#EXTINF:-1 tvg-id="hbocomedy.us" tvg-name="HBO COMEDY USA HD" tvg-logo="" group-title="",HBO COMEDY HD
+#EXTINF:-1 tvg-id="hbocomedy.us" tvg-name="HBO COMEDY USA HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/HBO_Comedy_HD_2008.svg/revision/latest?cb=20231013183947" group-title="",HBO COMEDY HD
 https://yupptv.rkdyiptv.workers.dev/live/1364.m3u8
 https://airtel.rkdyiptv.workers.dev/live/167.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5746
 
 HBO Movies 304 IS NOW HBO ZONE USA HD
-#EXTINF:-1 tvg-id="hbozone.us" tvg-name="HBO ZONE USA HD" tvg-logo="" group-title="", HBO Movies
+#EXTINF:-1 tvg-id="hbozone.us" tvg-name="HBO ZONE USA HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/HBO_Movies_2025.svg/revision/latest/scale-to-width-down/250?cb=20250904231017" group-title="", HBO Movies
 https://yupptv.rkdyiptv.workers.dev/live/1365.m3u8
 https://airtel.rkdyiptv.workers.dev/live/168.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5750
 
 HBO Latino 305
-#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | HBO EAST HD" tvg-logo="" group-title="", HBO Latino
+#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | HBO EAST HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/HBO_Latino_Logo.svg/1280px-HBO_Latino_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="", HBO Latino
 https://yupptv.rkdyiptv.workers.dev/live/7865.m3u8
 https://airtel.rkdyiptv.workers.dev/live/6036.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/2011.m3u8
 
 HBO West 306
-#EXTINF:-1 tvg-id="hbowest.us" tvg-name="HBO WEST USA HD" tvg-logo="" group-title="",HBO WEST
+#EXTINF:-1 tvg-id="hbowest.us" tvg-name="HBO WEST USA HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTahgNF-f-BCjPBhZfJT3Xyj6uvGZ49tHvQ0w&s" group-title="",HBO WEST
 https://yupptv.rkdyiptv.workers.dev/live/1362.m3u8
 https://airtel.rkdyiptv.workers.dev/live/6037.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476830
@@ -1547,7 +1547,7 @@ HBO Drama West 308
 
 
 HBO Drama 310 NOW HBO SIGNATURE USA HD
-#EXTINF:-1 tvg-id="hbosignature.us" tvg-name="HBO SIGNATURE USA HD" tvg-logo="" group-title="", HBO Drama
+#EXTINF:-1 tvg-id="hbosignature.us" tvg-name="HBO SIGNATURE USA HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b6/HBO_Drama_2025.svg/revision/latest/scale-to-width-down/250?cb=20250904230842" group-title="", HBO Drama
 https://yupptv.rkdyiptv.workers.dev/live/1363.m3u8
 https://airtel.rkdyiptv.workers.dev/live/165.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5749
@@ -1560,7 +1560,7 @@ Showtime On Demand1,8 320
 
 
 Paramount+ with Showtime 321 NOW SHOWTIME HD
-#EXTINF:-1 tvg-id="showtime.us" tvg-name="SHOWTIME HD" tvg-logo="" group-title="", Paramount+ with Showtime
+#EXTINF:-1 tvg-id="showtime.us" tvg-name="SHOWTIME HD" tvg-logo="https://variety.com/wp-content/uploads/2023/12/Paramount-With-Showtime-Linear-Rebrand.png?w=799&h=449&crop=1" group-title="", Paramount+ with Showtime
 https://yupptv.rkdyiptv.workers.dev/live/1872.m3u8
 https://airtel.rkdyiptv.workers.dev/live/175.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5780
@@ -1572,7 +1572,7 @@ https://airtel.rkdyiptv.workers.dev/live/177.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5776
 
 SHOxBET 323
-#EXTINF:-1 tvg-id="shoxbet.us" tvg-name="SHOX BET HD" tvg-logo="" group-title="",SHOxBET
+#EXTINF:-1 tvg-id="shoxbet.us" tvg-name="SHOX BET HD" tvg-logo="https://static0.srcdn.com/wordpress/wp-content/uploads/2025/05/shoxbet-1200-x-674-network-logo.png?q=70&fit=crop&w=1200&h=628&dpr=1" group-title="",SHOxBET
 https://yupptv.rkdyiptv.workers.dev/live/3116.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2266.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5787
@@ -1584,7 +1584,7 @@ https://airtel.rkdyiptv.workers.dev/live/2276.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5781
 
 Showtime Family Zone 325
-#EXTINF:-1 tvg-id="showtimefamilyzone.us" tvg-name="SHOWTIME FMAMILY ZONE HD" tvg-logo="" group-title="",SHOWTIME FMAMILY ZONE
+#EXTINF:-1 tvg-id="showtimefamilyzone.us" tvg-name="SHOWTIME FMAMILY ZONE HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8doD4ATcxF2Mr1Uf_pUFjItQKKXTDj0JAw&s" group-title="",SHOWTIME FAMILY ZONE
 https://yupptv.rkdyiptv.workers.dev/live/3121.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2275.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5779
@@ -1597,7 +1597,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5785
 
 Paramount+
 with Showtime West 327
-#EXTINF:-1 tvg-id="showtimewest.us" tvg-name="SHOWTIME HD WEST" tvg-logo="" group-title="",SHOWTIME WEST
+#EXTINF:-1 tvg-id="showtimewest.us" tvg-name="SHOWTIME HD WEST" tvg-logo="https://dishpromotions.com/wp-content/uploads/SHO-W-logo.png" group-title="",SHOWTIME WEST
 https://airtel.rkdyiptv.workers.dev/live/176.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1863.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476834
@@ -1611,7 +1611,7 @@ Showtime Showcase West 329
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5784
 
 Showtime Showcase 330
-#EXTINF:-1 tvg-id="showtimeshowcase.us" tvg-name="SHOWTIME SHOWCASE HD" tvg-logo="" group-title="",SHOWTIME SHOWCASE HD
+#EXTINF:-1 tvg-id="showtimeshowcase.us" tvg-name="SHOWTIME SHOWCASE HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmFuW4OYq1wRdJQYIhNW-Mc1_e0TnTSDCL-g&s" group-title="",SHOWTIME SHOWCASE HD
 https://yupptv.rkdyiptv.workers.dev/live/1861.m3u8
 https://airtel.rkdyiptv.workers.dev/live/179.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5783
@@ -1638,7 +1638,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5824
 
 
 Starz Kids & Family 342
-#EXTINF:-1 tvg-id="starzkidsfamily.us" tvg-name="STARZ KIDS & FAMILY HD" tvg-logo="" group-title="",STARZ KIDS & FAMILY
+#EXTINF:-1 tvg-id="starzkidsfamily.us" tvg-name="STARZ KIDS & FAMILY HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTH9GHiJqmsWvwGqDqUHYxGu5oZsqMVJV_wg&s" group-title="",STARZ KIDS & FAMILY
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5823
 https://yupptv.rkdyiptv.workers.dev/live/1871.m3u8
 https://airtel.rkdyiptv.workers.dev/live/187.m3u8
@@ -1651,7 +1651,7 @@ https://airtel.rkdyiptv.workers.dev/live/184.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5807
 
 Starz in Black 344
-#EXTINF:-1 tvg-id="starzencoreblack.us" tvg-name="STARZ IN BLACK HD" tvg-logo="" group-title="",STARZ IN BLACK
+#EXTINF:-1 tvg-id="starzencoreblack.us" tvg-name="STARZ IN BLACK HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzf5oqzEN-CKg9GVdH_ovC9mIHr6mjid07Q&s" group-title="",STARZ IN BLACK
 https://yupptv.rkdyiptv.workers.dev/live/3131.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2280.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5822
@@ -1669,7 +1669,7 @@ https://airtel.rkdyiptv.workers.dev/live/186.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5805
 
 Starz Cinema 347
-#EXTINF:-1 tvg-id="starzcinema.us" tvg-name="STARZ CINEMA HD" tvg-logo="" group-title="",STARZ CINEMA 
+#EXTINF:-1 tvg-id="starzcinema.us" tvg-name="STARZ CINEMA HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Starz_Cinema_2016.svg/960px-Starz_Cinema_2016.svg.png" group-title="",STARZ CINEMA 
 https://yupptv.rkdyiptv.workers.dev/live/1869.m3u8
 https://airtel.rkdyiptv.workers.dev/live/185.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5803
@@ -1683,18 +1683,18 @@ Starz Encore On Demand1,8 350
 •
 •
 Starz Encore 351
-#EXTINF:-1 tvg-id="starzencore.us" tvg-name="STARZ ENCORE" tvg-logo="" group-title="",STARZ ENCORE
+#EXTINF:-1 tvg-id="starzencore.us" tvg-name="STARZ ENCORE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQESFNQpLm26pwGbY9I47c50vkA7Mj7GccVEw&s" group-title="",STARZ ENCORE
 https://yupptv.rkdyiptv.workers.dev/live/1866.m3u8
 https://airtel.rkdyiptv.workers.dev/live/182.m3u8
 
 Starz Encore Suspense 352
-#EXTINF:-1 tvg-id="starzencoresuspense.us" tvg-name="STARZ ENORE SUSPENSE HD" tvg-logo="" group-title="",STARZ ENORE SUSPENSE
+#EXTINF:-1 tvg-id="starzencoresuspense.us" tvg-name="STARZ ENORE SUSPENSE HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_wjIBaZaw7BVVdf43su2vXWboyjUvve0bw&s" group-title="",STARZ ENORE SUSPENSE
 https://yupptv.rkdyiptv.workers.dev/live/3137.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2286.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5818
 
 Starz Encore Westerns 353
-#EXTINF:-1 tvg-id="starzencorewesterns.us" tvg-name="STARZ ENCORE WESTERN HD" tvg-logo="" group-title="",STARZ ENCORE WESTERN
+#EXTINF:-1 tvg-id="starzencorewesterns.us" tvg-name="STARZ ENCORE WESTERN HD" tvg-logo="https://www.tvinsider.com/wp-content/uploads/2022/03/starz-encore-westerns.png" group-title="",STARZ ENCORE WESTERN
 https://yupptv.rkdyiptv.workers.dev/live/3138.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2287.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476836
@@ -1706,19 +1706,19 @@ https://yupptv.rkdyiptv.workers.dev/live/3135.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2284.m3u8
 
 Starz Encore Black 355
-#EXTINF:-1 tvg-id="starzencoreblack.us" tvg-name="STARZ ENCORE BLACK HD" tvg-logo="" group-title="",STARZ ENCORE BLACK
+#EXTINF:-1 tvg-id="starzencoreblack.us" tvg-name="STARZ ENCORE BLACK HD" tvg-logo="https://www.tvinsider.com/wp-content/uploads/2022/03/starz-encore-black.png" group-title="",STARZ ENCORE BLACK
 https://yupptv.rkdyiptv.workers.dev/live/3134.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2283.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5812
 
 Starz Encore Family 356
-#EXTINF:-1 tvg-id="starzencorefamily.us" tvg-name="STARZ ENCORE FAMILY HD" tvg-logo="" group-title="",STARZ ENCORE FAMILY
+#EXTINF:-1 tvg-id="starzencorefamily.us" tvg-name="STARZ ENCORE FAMILY HD" tvg-logo="https://www.tvinsider.com/wp-content/uploads/2022/03/starz-encore-family.png" group-title="",STARZ ENCORE FAMILY
 https://yupptv.rkdyiptv.workers.dev/live/3136.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2285.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5817
 
 Starz Encore West 357
-#EXTINF:-1 tvg-id="starzencorewest.us" tvg-name="STARZ ENCORE HD WEST" tvg-logo="" group-title="",STARZ ENCORE WEST
+#EXTINF:-1 tvg-id="starzencorewest.us" tvg-name="STARZ ENCORE HD WEST" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBZxrq87QjTwJKzwTxQIeyny7UWvDoEdpKzg&s" group-title="",STARZ ENCORE WEST
 https://yupptv.rkdyiptv.workers.dev/live/3132.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2281.m3u8
 
@@ -1755,18 +1755,18 @@ Cinemax Hits 372
 
 
 Cinemáx 375
-#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | CINEMAX EAST HD" tvg-logo="" group-title="",CINEMAX Latino
+#EXTINF:-1 tvg-id="No details available" tvg-name="LAT | CINEMAX EAST HD" tvg-logo="https://static.wikia.nocookie.net/themovies/images/c/c9/Cinemax_%28Yellow%29.svg.png/revision/latest?cb=20180415140157" group-title="",CINEMAX LATINO
 https://yupptv.rkdyiptv.workers.dev/live/7886.m3u8
 https://airtel.rkdyiptv.workers.dev/live/6057.m3u8
 
 Cinemax Classics 376 NOW 5 STARMAX HD
-#EXTINF:-1 tvg-id="5starmax.us" tvg-name="5 STARMAX HD" tvg-logo="" group-title="", Cinemax Classics
+#EXTINF:-1 tvg-id="5starmax.us" tvg-name="5 STARMAX HD" tvg-logo="https://brandlogos.net/wp-content/uploads/2025/09/cinemax_classics-logo_brandlogos.net_nehp2-512x249.png" group-title="", Cinemax Classics
 https://yupptv.rkdyiptv.workers.dev/live/3130.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2273.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476832
 
 Cinemax West 378
-#EXTINF:-1 tvg-id="cinemaxpacific.us" tvg-name="CINEMAX WEST US 4K" tvg-logo="" group-title="",CINEMAX WEST
+#EXTINF:-1 tvg-id="cinemaxpacific.us" tvg-name="CINEMAX WEST US 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/Cinemax_2016.svg" group-title="",CINEMAX WEST
 https://airtel.rkdyiptv.workers.dev/live/2278.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/3126.m3u8
 

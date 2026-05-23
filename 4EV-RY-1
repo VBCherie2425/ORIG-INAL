@@ -166,7 +166,7 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476759
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476806
 
 CNN 25
-#EXTINF:-1 tvg-id="cnn.us" tvg-name="CNN 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="", CNN HD
+#EXTINF:-1 tvg-id="cnn.us" tvg-name="CNN 4K" tvg-logo="https://logodix.com/logo/38044.png" group-title="", CNN HD
 https://yupptv.rkdyiptv.workers.dev/live/3539.m3u8
 https://airtel.rkdyiptv.workers.dev/live/22.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=481650
@@ -261,13 +261,13 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476823
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=232
 
 FX 40
-#EXTINF:-1 tvg-id="fx.us" tvg-name="FX HD USA" tvg-logo="https://logodix.com/logo/2108550.png" group-title="",FX HD
+#EXTINF:-1 tvg-id="fx.us" tvg-name="FX HD USA" tvg-logo="https://logodix.com/logo/587455.png" group-title="",FX HD
 https://yupptv.rkdyiptv.workers.dev/live/1904.m3u8
 https://airtel.rkdyiptv.workers.dev/live/83.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5740
 
 Turner Classic Movies 41
-#EXTINF:-1 tvg-id="turnerclassicmovies.ca" tvg-name="TCM HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/TCM_2021.svg" group-title="",TCM HD
+#EXTINF:-1 tvg-id="turnerclassicmovies.ca" tvg-name="TCM HD" tvg-logo="https://logodix.com/logo/2108550.png" group-title="",TCM HD
 https://yupptv.rkdyiptv.workers.dev/live/2653.m3u8
 https://airtel.rkdyiptv.workers.dev/live/2300.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476827

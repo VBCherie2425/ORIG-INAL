@@ -1812,8 +1812,184 @@ Flix
 
 
 
+#EXTINF:-1 tvg-ID="" tvg-logo="https://static.wixstatic.com/media/96e4a0_f35fdba4698a45baa1673becebb1cb25~mv2.png/v1/fill/w_440,h_182,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/logo%20tss%20good.png" group-title="HAITI", TELE CARAIBES
+https://glb.bozztv.com/glb/hdirect/hdirect-telecaraibes/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/34753609.jpg" group-title="HAITI", TELE KISKEYA
+https://glb.bozztv.com/glb/hdirect/hdirect-teleginen/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4d/T%C3%A9l%C3%A9_M%C3%A9tropole_Logo.jpg/revision/latest?cb=20211026134859" group-title="HAITI", TELE METROPOLE
+https://glb.bozztv.com/glb/hdirect/hdirect-telemetrolple2/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa_FddJs8WfjxNPhJT_7neDHyW0sYpOzYK2g&s" group-title="HAITI", TELE UNION
+https://glb.bozztv.com/glb/hdirect/hdirect-radioteleunion/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://iptv.haitiendirect.com/channels/logo/cinepam.jpg" group-title="HAITI", CINEPAM
+https://glb.bozztv.com/glb/hdirect/hdirect-cinepam-2/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://lh6.googleusercontent.com/proxy/URRrQ2XEAFL7m745Yc0EO_QJ0OWE2sWPHBfKfpZwK52XjCexjw6oIMA3ta7fU7iO37_ngKq3WIuoyLJVmcxqOA" group-title="HAITI", KOUL TV
+https://glb.bozztv.com/glb/hdirect/hdirect-koultv/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://iptv.haitiendirect.com/channels/logo/konpa-station-tv.jpg" group-title="HAITI", KONPA STATION TV
+https://glb.bozztv.com/glb/hdirect/hdirect-konpastation/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://iptv.haitiendirect.com/channels/logo/two-koul-100-music-videos.jpg" group-title="HAITI", TWO KOUL TV
+https://glb.bozztv.com/glb/hdirect/hdirect-twokoul/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE6YR1R7z8KqxshacVoYqSUGv-7yyznfzGpA&s" group-title="HAITI", FUSION TV
+https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/chunklist_w912055167.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://image.roku.com/developer_channels/prod/fec6c52162e7ece3ea96c875796fbfc940d63e4e5273fecf43e06d26b1c8bde1.png" group-title="HAITI", Fidele TV
+https://59d39900ebfb8.streamlock.net/FIDELETV/FIDELETV/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://i1.sndcdn.com/avatars-000037008364-7aspiq-t240x240.jpg" group-title="HAITI", Kajou TV
+https://glb.bozztv.com/glb/hdirect/hdirect-kajoutv/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://4veh.org/wp-content/uploads/2023/05/4VEH-LOGO-FR.png" group-title="HAITI", Radio Télé 4VEH
+https://uni01rtmp.tulix.tv/4vehtv/4vehtv-firetv/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbV54YiEd2YjzTyxZ3WFjqOSO9Ll2gxTrzUA&s" group-title="HAITI", Radio Télé Hit
+https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhRYDb6W6-uTMm-sD_vzFsLPaspO0kTuQXQ&s" group-title="HAITI", Radio Télé Stanne Charitab
+https://59d39900ebfb8.streamlock.net/radiotelestannecharitab/radiotelestannecharitab/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://play-lh.googleusercontent.com/TaW_5ZTPMU359F7skc0SZHJk0-xnEVNtK4oKkcdOWq-gE3oJuWqcyk_APo0_UkuGgF0" group-title="HAITI", TeleMIX 
+https://haititivi.com/haiti/telemix1/index.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://telepam.tv/wp-content/uploads/2022/09/telepammmm.png" group-title="HAITI", Tele Pam
+https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://editor.zenomedia.com/resources/zs_station/436269/CardWebsite/image.png" group-title="HAITI", Tele Louange
+https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3e50HiORTdklt7K3ajHXQnBeObinL1mQ1hw&s" group-title="HAITI", HMI PROMZ NEWS
+https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://iptv.haitiendirect.com/channels/logo/nago-tv.png" group-title="HAITI", NAGO TV
+https://glb.bozztv.com/glb/hdirect/hdirect-nagotv/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOzfNC9b835ezA5seTgnyxKWRIBBGP405hww&s" group-title="HAITI", Tele Ginen
+http://teleginen.srfms.com:1935/teleginen/livestream/chunklist_w531595620.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2017/01/Radio-Tele-Puissance.jpg" group-title="HAITI", Radio Tele Puissance
+https://video1.getstreamhosting.com:1936/8560/8560/chunklist_w486676635.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBxAI0dE8ZDq8J4D5eq3HN6lkPwIMO_SAXnw&sg" group-title="HAITI", Radio Tele Boston
+https://glb.bozztv.com/glb/hdirect/hdirect-teleboston/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a
+https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgoCmou4dsBheJth6CDzYrLVp1P7Re6KyfHw&s" group-title="HAITI", BPX TV
+https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://www.coolstreaming.us/img/ch/image2391130104.jpg" group-title="HAITI", TMA
+http://hls.tmacaraibes.com/live/index.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://televariete.com/tva30/logo.png" group-title="HAITI", TELE PACIFIC
+https://hls-p1st0n8r.livepush.io/live_cdn/nsOk3qoty1d5HDD/emB7xoUdyMbnjH8/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://televariete.com/tva30/logo.png" group-title="HAITI", TRIPOTAIY LAKAY
+https://server2.lakayonline.com/TripotayLakay/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-ID="" tvg-logo="https://televariete.com/tva30/logo.png" group-title="HAITI", Planet Compas
+https://5dcab9aed5331.streamlock.net/mrcompas1/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleZoukla.mq@SD",Tele Zoukla
+https://vdo.pro-fhi.net:3228/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="TVFamille.mq@SD",TV Famille
+https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1,Alba XXX 1 HD 🔞 
+http://94.130.17.197:80/stream/7/index.m3u8?username=Ji6Rs0GQ4v&password=W0paNLA5la
+#EXTINF:-1,Alba XXX 3 HD 🔞 
+http://94.130.17.197:80/stream/1/index.m3u8?username=Ji6Rs0GQ4v&password=W0paNLA5la
+#EXTINF:-1,Alba XXX 4 HD 🔞 
+http://94.130.17.197:80/stream/2/index.m3u8?username=Ji6Rs0GQ4v&password=W0paNLA5la
+#EXTINF:-1,Alba XXX 5 HD 🔞 
+http://94.130.17.197:80/stream/3/index.m3u8?username=Ji6Rs0GQ4v&password=W0paNLA5la
+#EXTINF:-1,Alba XXX 7 HD 🔞 
+http://94.130.17.197:80/stream/5/index.m3u8?username=Ji6Rs0GQ4v&password=W0paNLA5la
+#EXTINF:-1,Alba XXX 8 HD 🔞 
+http://94.130.17.197:80/stream/6/index.m3u8?username=Ji6Rs0GQ4v&password=W0paNLA5la
+
+
+#EXTINF:-1,adult1 🔞 
+http://143.244.62.109:80/adult1/tracks-v1a1/mono.m3u8
+#EXTINF:-1,adult2 🔞 
+http://143.244.62.109:80/adult2/tracks-v1a1/mono.m3u8
+#EXTINF:-1,adult3 🔞 
+http://143.244.62.109:80/adult3/tracks-v1a1/mono.m3u8
+#EXTINF:-1,adult4 🔞 
+http://143.244.62.109:80/adult4/tracks-v1a1/mono.m3u8
+#EXTINF:-1,adult5 🔞 
+http://143.244.62.109:80/adult5/tracks-v1a1/mono.m3u8
+#EXTINF:-1,adult6 🔞 
+http://143.244.62.109:80/adult6/tracks-v1a1/mono.m3u8
+#EXTINF:-1,adult7 🔞 
+http://143.244.62.109:80/adult7/tracks-v1a1/mono.m3u8
+#EXTINF:-1,erox 🔞 
+http://143.244.62.109:80/erox/tracks-v1a1/mono.m3u8
+
+
+#EXTINF:-1,Private HD 🔞 
+https://srv1.adriatelekom.com/Private/index.m3u8
+#EXTINF:-1,Hustler HD 🔞 
+https://srv1.adriatelekom.com/Hustler/index.m3u8
+#EXTINF:-1,Dorcel HD 🔞 
+https://srv1.adriatelekom.com/DorcelHD/index.m3u8
+#EXTINF:-1,FrenchLover HD 🔞 
+https://srv1.adriatelekom.com/FrenchLover/index.m3u8
+#EXTINF:-1,Babes TV 🔞 
+https://srv1.adriatelekom.com/BabesTV/index.m3u8
+#EXTINF:-1,Reality Kings 🔞 
+https://srv1.adriatelekom.com/RealityKings/index.m3u8
+#EXTINF:-1,BangU 🔞 
+https://srv1.adriatelekom.com/BangU/index.m3u8
+#EXTINF:-1,Playboy TV HD
+https://srv1.adriatelekom.com/PlayboyHD/index.m3u8
+#EXTINF:-1,Pink Erotic 1 🔞 
+https://srv1.adriatelekom.com/PinkErotic1/index.m3u8
+#EXTINF:-1,Pink Erotic 2 🔞 
+https://srv1.adriatelekom.com/PinkErotic2/index.m3u8
+#EXTINF:-1,Pink Erotic 3 🔞 
+https://srv1.adriatelekom.com/PinkErotic3/index.m3u8
+#EXTINF:-1,Pink Erotic 4 🔞 
+https://srv1.adriatelekom.com/PinkErotic4/index.m3u8
+#EXTINF:-1,Pink Erotic 5 🔞 
+https://srv1.adriatelekom.com/PinkErotic5/index.m3u8
+#EXTINF:-1,Pink Erotic 6 🔞 
+https://srv1.adriatelekom.com/PinkErotic6/index.m3u8
+
+#EXTINF:-1,XY Plus 🔞 
+http://94.156.59.233:8899/udp/239.10.3.18:30000
+#EXTINF:-1,XYplus 🔞 
+http://94.156.59.233:8899/udp/239.10.3.17:30000
+#EXTINF:-1,PassionXXX 🔞 
+http://94.156.59.233:8899/udp/239.10.2.180:30000
+#EXTINF:-1,PassionXXX
+http://94.156.59.233:8899/udp/239.10.2.181:30000
+#EXTINF:-1,Pink O TV 🔞 
+http://94.156.59.233:8899/udp/239.10.2.198:30000
+#EXTINF:-1,Pink O 2 🔞 
+http://94.156.59.233:8899/udp/239.10.2.199:30000
 
 
 

@@ -41,14 +41,14 @@ http://origin.thetvapp.to/hls/IONTVEast/index.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=209
 
 NBC (WNBC)4
-#EXTINF:-1 tvg-id="515" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/WNBC_2023.svg/1280px-WNBC_2023.svg.png" group-title="",NBC
+#EXTINF:-1 tvg-id="515" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/WNBC_2023.svg/1280px-WNBC_2023.svg.png" group-title="",WNBC HDTV.us
 http://192.168.1.61:5004/auto/v4.1
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=515
 https://yupptv.rkdyiptv.workers.dev/live/6373.m3u8
 https://iptv.852851.xyz/ch/0821f58c90f6b60c6b991c9a8d89255e/master.m3u8
 
 FOX (WNYW)5
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/451e1b93-9c46-4e4d-9e4e-570ffa420eee/dj8lmnu-ce644baa-f133-4ef0-8e8d-51cad5e49216.png/v1/fill/w_1280,h_413/wnyw_logo__df_corp_au__by_potolo2009_dj8lmnu-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDEzIiwicGF0aCI6Ii9mLzQ1MWUxYjkzLTljNDYtNGU0ZC05ZTRlLTU3MGZmYTQyMGVlZS9kajhsbW51LWNlNjQ0YmFhLWYxMzMtNGVmMC04ZThkLTUxY2FkNWU0OTIxNi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.zSdwQvijYtLQUISQAjGKkL3i78DuxgudrYxLJWYA-sM" group-logo="", FOX 5
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/451e1b93-9c46-4e4d-9e4e-570ffa420eee/dj8lmnu-ce644baa-f133-4ef0-8e8d-51cad5e49216.png/v1/fill/w_1280,h_413/wnyw_logo__df_corp_au__by_potolo2009_dj8lmnu-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDEzIiwicGF0aCI6Ii9mLzQ1MWUxYjkzLTljNDYtNGU0ZC05ZTRlLTU3MGZmYTQyMGVlZS9kajhsbW51LWNlNjQ0YmFhLWYxMzMtNGVmMC04ZThkLTUxY2FkNWU0OTIxNi5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.zSdwQvijYtLQUISQAjGKkL3i78DuxgudrYxLJWYA-sM" group-logo="", WNYW HDTV.us
 http://192.168.1.61:5004/auto/v5.1
 http://208.86.19.13:81/103.stream/index.m3u8
 http://204.12.231.10/service/scripts/1pmisgtv/isg.php?id=20000184&type=stream.m3u8
@@ -64,7 +64,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u
 http://origin.thetvapp.to/hls/UnivisionEast/index.m3u8
 
 ABC (WABC)7
-#EXTINF:-1 tvg-id="295" tvg-logo="https://i1.sndcdn.com/artworks-ANbyTXIO3A54fiTw-sXnUnw-t500x500.png" group-title="", ABC 7
+#EXTINF:-1 tvg-id="295" tvg-logo="https://i1.sndcdn.com/artworks-ANbyTXIO3A54fiTw-sXnUnw-t500x500.png" group-title="", WABC.us
 http://192.168.1.61:5004/auto/v7.1
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=295
 https://yupptv.rkdyiptv.workers.dev/live/1148.m3u8

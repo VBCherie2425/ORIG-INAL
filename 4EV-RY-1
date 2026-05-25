@@ -24,7 +24,7 @@ Cheddar News (HD Only)1
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=5636
 
 CBS (WCBS)2
-#EXTINF:-1 tvg-id="358" tvg-logo="https://static.wikia.nocookie.net/logo-timeline/images/2/2f/WCBS93.png/revision/latest?cb=20210301005135" group-title="", CBS
+#EXTINF:-1 tvg-id="358" tvg-logo="https://static.wikia.nocookie.net/logo-timeline/images/2/2f/WCBS93.png/revision/latest?cb=20210301005135" group-title="", WCBS HDTV.us
 http://192.168.1.61:5004/auto/v2.1
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=358
 https://airtel.rkdyiptv.workers.dev/live/2031.m3u8
@@ -33,7 +33,7 @@ https://yupptv.rkdyiptv.workers.dev/live/3384.m3u8
 https://iptv.852851.xyz/ch/522dc852809a29da8ebbe673856af9ac/master.m3u8
 
 ION (WPXN)3
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://logodix.com/logo/451821.png" group-logo="", ION
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://logodix.com/logo/451821.png" group-logo="", ION East Cable/Dish.us
 http://192.168.1.61:5004/auto/v31.1
 http://204.12.231.10/service/scripts/1pmisgtv/isg.php?id=20000472&type=stream.m3u8
 http://origin.thetvapp.to/hls/IONTVEast/index.m3u8
@@ -79,7 +79,7 @@ http://flashvpn.nl:8080/play/zjmP9z8iUJwZbQfshWkEoIimkjss8iOudERJ3yu5hWQ/ts
 https://dbrb49pjoymg4.cloudfront.net/10001/99951337/hls/playlist.m3u8?ads.xumo_channelId=99951337
 
 My9 (WWOR)9
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | MY9" tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2019/06/wwor-logo.jpg" group-title="", MY9
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | MY9" tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2019/06/wwor-logo.jpg" group-title="", WWOR HDTV.us
 http://192.168.1.61:5004/auto/v9.1
 https://yupptv.rkdyiptv.workers.dev/live/7352.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5414.m3u8
@@ -90,7 +90,7 @@ WLNY 10
 http://flashvpn.nl:8080/play/zjmP9z8iUJwZbQfshWkEoHjYLWh57RJNaiI1AsBzCAk/ts
 
 CW (WPIX) 11
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://static-www.adweek.com/wp-content/uploads/sites/4/2021/05/WPIX.png?w=600" group-logo="", PIX11
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://static-www.adweek.com/wp-content/uploads/sites/4/2021/05/WPIX.png?w=600" group-logo="", WPIX HDTV.us
 http://192.168.1.61:5004/auto/v11.1
 http://208.86.19.13:81/106.stream/index.m3u8
 http://origin.thetvapp.to/hls/WPIX/index.m3u8
@@ -124,12 +124,12 @@ http://212.102.60.231/QVC/index.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=227
 
 Telemundo (WNJU) 16
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://static.wikia.nocookie.net/tvstations/images/5/58/Telemundo_47_2018.png/revision/latest/thumbnail/width/360/height/360?cb=20190613134720" group-logo="", Telemundo
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://static.wikia.nocookie.net/tvstations/images/5/58/Telemundo_47_2018.png/revision/latest/thumbnail/width/360/height/360?cb=20190613134720" group-logo="", Telemundo Network (East).us
 http://192.168.1.61:5004/auto/v47.1
 http://origin.thetvapp.to/hls/TelemundoEast/index.m3u8
 
 UniMÁS 17
-#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/WFUT-DT_%282021%29.svg/1280px-WFUT-DT_%282021%29.svg.png" group-logo="", UniMÁS
+#EXTINF:-1 group-logo="" group-title="" tvg-id="Badminton" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/WFUT-DT_%282021%29.svg/1280px-WFUT-DT_%282021%29.svg.png" group-logo="", UniMás (East).us
 http://192.168.1.61:5004/auto/v68.1
 
 HSN 18/147
@@ -154,7 +154,7 @@ NYC Life 22
 http://192.168.1.61:5004/auto/v25.1
 
 MS Now 23
-#EXTINF:-1 tvg-id="I9511.16300.schedulesdirect.org" tvg-name="MSNBC HD" tvg-logo="" group-title="",MSNBC HD
+#EXTINF:-1 tvg-id="I9511.16300.schedulesdirect.org" tvg-name="MSNBC HD" tvg-logo="" group-title="", MS NOW HDTV.us
 https://yupptv.rkdyiptv.workers.dev/live/365.m3u8
 https://airtel.rkdyiptv.workers.dev/live/32.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=475047

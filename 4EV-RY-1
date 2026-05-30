@@ -42,7 +42,7 @@ http://origin.thetvapp.to/hls/IONTVEast/index.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=209
 
 NBC (WNBC)4
-#EXTINF:-1 tvg-id="515" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/WNBC_2023.svg/1280px-WNBC_2023.svg.png" group-title="",WNBC HDTV.us
+#EXTINF:-1 tvg-id="NBC (WNBC) New York, NY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/WNBC_2023.svg/1280px-WNBC_2023.svg.png" group-title="",NBC
 http://192.168.1.61:5004/auto/v4.1
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=515
 https://yupptv.rkdyiptv.workers.dev/live/6373.m3u8
@@ -211,7 +211,7 @@ https://airtel.rkdyiptv.workers.dev/live/234.m3u8
 https://yupptv.rkdyiptv.workers.dev/live/1183.m3u8
 
 CARTOON NETWORK 32
-#EXTINF:0 CUID="39" tvg-name="CARTOON NETWORK" tvg-id="cartoonnetwork.us" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="",Cartoon Network.us
+#EXTINF:0 CUID="39" tvg-name="CARTOON NETWORK" tvg-id="Cartoon Network USA - Eastern Feed" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="", CARTOON NETWORK
 https://airtel.rkdyiptv.workers.dev/live/230.m3u8
 http://23.237.104.106:8080/USA_CARTOON_NETWORK/index.m3u8
 http://204.12.231.10/service/scripts/1pmisgtv/isg.php?id=20000026&type=stream.m3u8
@@ -245,19 +245,19 @@ http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476839
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=7018
 
 TNT 37
-#EXTINF:-1 tvg-id="I138.11164.schedulesdirect.org" tvg-name="TNT HD USA" tvg-logo="https://logodix.com/logo/294092.png" group-title="",TNT.us
+#EXTINF:-1 tvg-id="TNT - Eastern Feed" tvg-name="TNT HD USA" tvg-logo="https://logodix.com/logo/294092.png" group-title="",TNT
 https://yupptv.rkdyiptv.workers.dev/live/1177.m3u8
 https://airtel.rkdyiptv.workers.dev/live/117.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=235
 
 USA Network 38
-#EXTINF:-1 tvg-id="I105.58452.schedulesdirect.org" tvg-name="USA NETWORK HD" tvg-logo="" group-title="",USA Network.us
+#EXTINF:-1 tvg-id="USA Network - East Feed" tvg-name="USA NETWORK HD" tvg-logo="" group-title="", USA NETWORK
 https://yupptv.rkdyiptv.workers.dev/live/353.m3u8
 https://airtel.rkdyiptv.workers.dev/live/85.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=242
 
 TBS 39
-#EXTINF:-1 tvg-id="I9499.58515.schedulesdirect.org" tvg-name="TBS HD USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/1280px-TBS_2020.svg.png" group-title="",TBS.us
+#EXTINF:-1 tvg-id="TBS - East" tvg-name="TBS HD USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/1280px-TBS_2020.svg.png" group-title="",TBS
 https://yupptv.rkdyiptv.workers.dev/live/1790.m3u8
 https://airtel.rkdyiptv.workers.dev/live/118.m3u8
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=476823

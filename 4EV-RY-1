@@ -79,8 +79,8 @@ https://yupptv.rkdyiptv.workers.dev/live/6311.m3u8
 http://flashvpn.nl:8080/play/zjmP9z8iUJwZbQfshWkEoIimkjss8iOudERJ3yu5hWQ/ts
 https://dbrb49pjoymg4.cloudfront.net/10001/99951337/hls/playlist.m3u8?ads.xumo_channelId=99951337
 
-My9 (WWOR)9
-#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | MY9" tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2019/06/wwor-logo.jpg" group-title="", WWOR HDTV.us
+My9 (WWOR)9    WWOR HDTV.us
+#EXTINF:-1 tvg-id="No details available" tvg-name="CAR | MY9" tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2019/06/wwor-logo.jpg" group-title="", MY9 (WWOR) New York, NY
 http://192.168.1.61:5004/auto/v9.1
 https://yupptv.rkdyiptv.workers.dev/live/7352.m3u8
 https://airtel.rkdyiptv.workers.dev/live/5414.m3u8

@@ -1810,10 +1810,8 @@ Flix
 
 
 
-
-
-
-
+#EXTINF:-1 tvg-id="5831" tvg-logo="http://tv.max4k.us/stalker_portal/misc/logos/320/5831.png" group-title="", Cairo TV TEST
+rtmp://172.245.236.228/live/stream
 
 #EXTINF:-1 tvg-ID="" tvg-logo="https://static.wixstatic.com/media/96e4a0_f35fdba4698a45baa1673becebb1cb25~mv2.png/v1/fill/w_440,h_182,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/logo%20tss%20good.png" group-title="", TELE CARAIBES
 https://glb.bozztv.com/glb/hdirect/hdirect-telecaraibes/index.m3u8?token=3603d2bd60e2cc5962154d3dc88d7a6a

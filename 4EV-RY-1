@@ -1906,6 +1906,72 @@ https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 
 
 
+#EXTINF:-1 tvg-chno="167" tvg-id="Live.Event.us" tvg-name="[Austrian Bundesliga] Austria Vienna vs RB Salzburg (STRMHUB)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Austrian Bundesliga] Austria Vienna vs RB Salzburg (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/W0dLASf0cHZ8/index.m3u8
+
+#EXTINF:-1 tvg-chno="168" tvg-id="Live.Event.us" tvg-name="[Austrian Bundesliga] LASK Linz vs SK Sturm Graz (STRMHUB)" tvg-logo="https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png" group-title="Live Events",[Austrian Bundesliga] LASK Linz vs SK Sturm Graz (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/GV3AN0c16n/index.m3u8
+
+#EXTINF:-1 tvg-chno="204" tvg-id="Soccer.Dummy.us" tvg-name="[Coppa Italia] Lazio vs Atalanta (STRMHUB)" tvg-logo="https://i.gyazo.com/8fd7660cca8f8b690f50979b72b295c3.png" group-title="Live Events",[Coppa Italia] Lazio vs Atalanta (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/n2yrCL6YfnxN/index.m3u8
+
+#EXTINF:-1 tvg-chno="205" tvg-id="Soccer.Dummy.us" tvg-name="[Coppa Italia] Lazio vs Atalanta (STRMSGATE)" tvg-logo="https://i.gyazo.com/8fd7660cca8f8b690f50979b72b295c3.png" group-title="Live Events",[Coppa Italia] Lazio vs Atalanta (STRMSGATE)
+#EXTVLCOPT:http-referrer=https://instream.click/jwp-us.php?stream=NFLHD6
+#EXTVLCOPT:http-origin=https://instream.click/jwp-us.php?stream=NFLHD6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://instreams.live/US/NFLHD6/index.m3u8
+
+#EXTINF:-1 tvg-chno="206" tvg-id="Soccer.Dummy.us" tvg-name="[Coupe de France] Nice vs Strasbourg (STRMSGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png" group-title="Live Events",[Coupe de France] Nice vs Strasbourg (STRMSGATE)
+#EXTVLCOPT:http-referrer=https://instream.click/jwp-us.php?stream=NFLHD7
+#EXTVLCOPT:http-origin=https://instream.click/jwp-us.php?stream=NFLHD7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://instreams.pro/US/NFLHD7/index.m3u8
+
+
+#EXTINF:-1 tvg-chno="207" tvg-id="Soccer.Dummy.us" tvg-name="[Dutch Eredivisie] Sparta Rotterdam vs Telstar (STRMHUB)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Live Events",[Dutch Eredivisie] Sparta Rotterdam vs Telstar (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/DzazxOvS3QE1/index.m3u8
+
+
+#EXTINF:-1 tvg-chno="221" tvg-id="Soccer.Dummy.us" tvg-name="[French Ligue 1] Nantes vs Paris Saint-Germain (STRMHUB)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[French Ligue 1] Nantes vs Paris Saint-Germain (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/ZWevymm11TKF/index.m3u8
+
+#EXTINF:-1 tvg-chno="251" tvg-id="Soccer.Dummy.us" tvg-name="[Greek Super League] Atromitos vs Panserraikos FC (STRMHUB)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png" group-title="Live Events",[Greek Super League] Atromitos vs Panserraikos FC (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/Jdw0MBPCGVpp/index.m3u8
+
+#EXTINF:-1 tvg-chno="252" tvg-id="Soccer.Dummy.us" tvg-name="[Greek Super League] Kifisia vs Larissa FC (STRMHUB)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png" group-title="Live Events",[Greek Super League] Kifisia vs Larissa FC (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/3ad5SgDOlJ1v/index.m3u8
+
+#EXTINF:-1 tvg-chno="253" tvg-id="Soccer.Dummy.us" tvg-name="[Greek Super League] Panetolikos vs Asteras Tripoli (STRMHUB)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/98.png" group-title="Live Events",[Greek Super League] Panetolikos vs Asteras Tripoli (STRMHUB)
+#EXTVLCOPT:http-referrer=https://hardsmart.click
+#EXTVLCOPT:http-origin=https://hardsmart.click
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0
+https://smarthard.click/hls/fQo3pGg6aKFx/index.m3u8
+
+
+
+
+
 
 
 

@@ -1817,6 +1817,289 @@ Flix
 
 
 
+#EXTM3U x-tvg-url="nowstreams.xml"
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (BBC One)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (ERT 1)
+https://s2.kora.st/channel?id=23
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (Azteca 7)
+https://s2.kora.st/channel?id=27
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (beIN Sports 1)
+https://s2.kora.st/channel?id=51
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (YLE TV2)
+https://s2.kora.st/channel?id=72
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (TV4)
+https://s2.kora.st/channel?id=74
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-usa-paraguay-2026-06-13-04-00" group-title="FIFA World Cup",USA vs Paraguay (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (ITV 1)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (ERT 2)
+https://s2.kora.st/channel?id=24
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (Azteca 7)
+https://s2.kora.st/channel?id=27
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (M6)
+https://s2.kora.st/channel?id=56
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (MTV Urheilu 1)
+https://s2.kora.st/channel?id=71
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (TV4)
+https://s2.kora.st/channel?id=74
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-qatar-switzerland-2026-06-13-22-00" group-title="FIFA World Cup",Qatar vs Switzerland (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-13-13-30" group-title="Formula 1",Spanish Grand Prix (Sky Sports F1)
+https://s2.kora.st/channel?id=7
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-13-13-30" group-title="Formula 1",Spanish Grand Prix (DAZN F1)
+https://s2.kora.st/channel?id=30
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-13-13-30" group-title="Formula 1",Spanish Grand Prix (V Sport Motor)
+https://s2.kora.st/channel?id=77
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-13-17-00" group-title="Formula 1",Spanish Grand Prix (Sky Sports F1)
+https://s2.kora.st/channel?id=7
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-13-17-00" group-title="Formula 1",Spanish Grand Prix (DAZN F1)
+https://s2.kora.st/channel?id=30
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-13-17-00" group-title="Formula 1",Spanish Grand Prix (V Sport Motor)
+https://s2.kora.st/channel?id=77
+#EXTINF:-1 tvg-id="champions-league-handball-sc-magdeburg-fuchse-berlin-2026-06-13-16-00" group-title="Champions League",SC Magdeburg vs Fuchse Berlin (DF1)
+https://s2.kora.st/channel?id=12
+#EXTINF:-1 tvg-id="champions-league-handball-aalborg-barcelona-2026-06-13-19-00" group-title="Champions League",Aalborg vs Barcelona (DF1)
+https://s2.kora.st/channel?id=12
+#EXTINF:-1 tvg-id="cfl-canadian-football-toronto-argonauts-montreal-alouettes-2026-06-13-02-00" group-title="CFL",Toronto Argonauts vs Montreal Alouettes (TSN3)
+https://s2.kora.st/channel?id=33
+#EXTINF:-1 tvg-id="pfl-mma-wasi-adeshina-nacho-campos-2026-06-13-21-00" group-title="PFL",Wasi Adeshina vs Nacho Campos (RMC Sport 1)
+https://s2.kora.st/channel?id=50
+#EXTINF:-1 tvg-id="finland-veikkausliiga-football-inter-turku-oulu-2026-06-13-15-00" group-title="Finland Veikkausliiga",Inter Turku vs Oulu (Ruutu+)
+https://s2.kora.st/channel?id=73
+#EXTINF:-1 tvg-id="finland-veikkausliiga-football-vps-kups-2026-06-13-17-00" group-title="Finland Veikkausliiga",VPS vs KuPS (Ruutu+)
+https://s2.kora.st/channel?id=73
+#EXTINF:-1 tvg-id="finland-veikkausliiga-football-mariehamn-gnistan-2026-06-13-19-00" group-title="Finland Veikkausliiga",Mariehamn vs Gnistan (Ruutu+)
+https://s2.kora.st/channel?id=73
+#EXTINF:-1 tvg-id="finland-veikkausliiga-football-ilves-tps-2026-06-13-15-00" group-title="Finland Veikkausliiga",Ilves vs TPS (Ruutu+)
+https://s2.kora.st/channel?id=75
+#EXTINF:-1 tvg-id="finland-veikkausliiga-football-jaro-hjk-2026-06-13-17-00" group-title="Finland Veikkausliiga",Jaro vs HJK (Ruutu+)
+https://s2.kora.st/channel?id=75
+#EXTINF:-1 tvg-id="finland-veikkausliiga-football-lahti-sjk-2026-06-13-19-00" group-title="Finland Veikkausliiga",Lahti vs SJK (Ruutu+)
+https://s2.kora.st/channel?id=75
+#EXTINF:-1 tvg-id="nrl-rugby-canberra-raiders-parramatta-eels-2026-06-13-12-35" group-title="NRL",Canberra Raiders vs Parramatta Eels (Fox Sports 2)
+https://s2.kora.st/channel?id=82
+#EXTINF:-1 tvg-id="afl-australian-football-essendon-bombers-melbourne-demons-2026-06-13-06-15" group-title="AFL",Essendon Bombers vs Melbourne Demons (Fox Soccer Plus)
+https://s2.kora.st/channel?id=83
+#EXTINF:-1 tvg-id="afl-australian-football-west-coast-eagles-north-melbourne-kangaroos-2026-06-13-09-15" group-title="AFL",West Coast Eagles vs North Melbourne Kangaroos (Fox Soccer Plus)
+https://s2.kora.st/channel?id=83
+#EXTINF:-1 tvg-id="afl-australian-football-sydney-swans-port-adelaide-power-2026-06-13-12-35" group-title="AFL",Sydney Swans vs Port Adelaide Power (Fox Soccer Plus)
+https://s2.kora.st/channel?id=83
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (BBC One)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (Sport TV1)
+https://s2.kora.st/channel?id=21
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (ERT 2)
+https://s2.kora.st/channel?id=24
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (Azteca 7)
+https://s2.kora.st/channel?id=27
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (RAI 1)
+https://s2.kora.st/channel?id=47
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (M6)
+https://s2.kora.st/channel?id=56
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (TV2 Sport X)
+https://s2.kora.st/channel?id=69
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (HRT 2)
+https://s2.kora.st/channel?id=70
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (MTV Urheilu 1)
+https://s2.kora.st/channel?id=71
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (SVT 1)
+https://s2.kora.st/channel?id=73
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-brazil-morocco-2026-06-14-01-00" group-title="FIFA World Cup",Brazil vs Morocco (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (BBC One)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (ERT 1)
+https://s2.kora.st/channel?id=23
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (beIN Sports 1)
+https://s2.kora.st/channel?id=51
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (HRT 2)
+https://s2.kora.st/channel?id=70
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (MTV Urheilu 1)
+https://s2.kora.st/channel?id=71
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (SVT 1)
+https://s2.kora.st/channel?id=73
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-haiti-scotland-2026-06-14-04-00" group-title="FIFA World Cup",Haiti vs Scotland (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (ITV 1)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (ERT 1)
+https://s2.kora.st/channel?id=23
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (beIN Sports 1)
+https://s2.kora.st/channel?id=51
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (HRT 2)
+https://s2.kora.st/channel?id=70
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (MTV Urheilu 1)
+https://s2.kora.st/channel?id=71
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (TV4)
+https://s2.kora.st/channel?id=74
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (Fox Sports 1)
+https://s2.kora.st/channel?id=81
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-australia-turkey-2026-06-14-07-00" group-title="FIFA World Cup",Australia vs Turkey (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (ITV 1)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (Sport TV1)
+https://s2.kora.st/channel?id=21
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (ERT 2)
+https://s2.kora.st/channel?id=24
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (M6)
+https://s2.kora.st/channel?id=56
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (HRT 2)
+https://s2.kora.st/channel?id=70
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (YLE TV2)
+https://s2.kora.st/channel?id=72
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (TV4)
+https://s2.kora.st/channel?id=74
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-germany-curacao-2026-06-14-20-00" group-title="FIFA World Cup",Germany vs Curacao (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (ITV 1)
+https://s2.kora.st/channel?id=1
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (SBS)
+https://s2.kora.st/channel?id=9
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (MagentaTV)
+https://s2.kora.st/channel?id=11
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (ERT 2)
+https://s2.kora.st/channel?id=24
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (Azteca 7)
+https://s2.kora.st/channel?id=27
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (TSN1)
+https://s2.kora.st/channel?id=31
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (RAI 1)
+https://s2.kora.st/channel?id=47
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (M6)
+https://s2.kora.st/channel?id=56
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (TVP Sport)
+https://s2.kora.st/channel?id=60
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (HRT 2)
+https://s2.kora.st/channel?id=70
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (YLE TV2)
+https://s2.kora.st/channel?id=72
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (TV4)
+https://s2.kora.st/channel?id=74
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (NPO 1)
+https://s2.kora.st/channel?id=88
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (TRT 1)
+https://s2.kora.st/channel?id=91
+#EXTINF:-1 tvg-id="fifa-world-cup-football-netherlands-japan-2026-06-14-23-00" group-title="FIFA World Cup",Netherlands vs Japan (DAZN Mundial)
+https://s2.kora.st/channel?id=100
+#EXTINF:-1 tvg-id="nba-basketball-new-york-knicks-san-antonio-spurs-2026-06-14-03-30" group-title="NBA",New York Knicks vs San Antonio Spurs (ABC)
+https://s2.kora.st/channel?id=2
+#EXTINF:-1 tvg-id="nba-basketball-new-york-knicks-san-antonio-spurs-2026-06-14-03-30" group-title="NBA",New York Knicks vs San Antonio Spurs (TSN2)
+https://s2.kora.st/channel?id=32
+#EXTINF:-1 tvg-id="nba-basketball-new-york-knicks-san-antonio-spurs-2026-06-14-03-30" group-title="NBA",New York Knicks vs San Antonio Spurs (ESPN Deportes)
+https://s2.kora.st/channel?id=86
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-14-16-00" group-title="Formula 1",Spanish Grand Prix (Sky Sports F1)
+https://s2.kora.st/channel?id=7
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-14-16-00" group-title="Formula 1",Spanish Grand Prix (Sky Sports F1)
+https://s2.kora.st/channel?id=12
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-14-16-00" group-title="Formula 1",Spanish Grand Prix (DAZN F1)
+https://s2.kora.st/channel?id=30
+#EXTINF:-1 tvg-id="formula-1-motorsport-spanish-grand-prix-2026-06-14-16-00" group-title="Formula 1",Spanish Grand Prix (V Sport Motor)
+https://s2.kora.st/channel?id=77
+#EXTINF:-1 tvg-id="cfl-canadian-football-bc-lions-saskatchewan-roughriders-2026-06-14-02-00" group-title="CFL",BC Lions vs Saskatchewan Roughriders (CBS Sports Network)
+https://s2.kora.st/channel?id=8
+#EXTINF:-1 tvg-id="nascar-cup-series-motorsport-great-american-getaway-400-2026-06-14-22-00" group-title="NASCAR Cup Series",Great American Getaway 400 (Sportdigital1+)
+https://s2.kora.st/channel?id=20
+#EXTINF:-1 tvg-id="france-top-14-rugby-stade-francais-la-rochelle-2026-06-14-22-00" group-title="France Top 14",Stade Francais vs La Rochelle (M. Deportes)
+https://s2.kora.st/channel?id=26
+#EXTINF:-1 tvg-id="france-top-14-rugby-stade-francais-la-rochelle-2026-06-14-22-00" group-title="France Top 14",Stade Francais vs La Rochelle (Canal+)
+https://s2.kora.st/channel?id=50
+#EXTINF:-1 tvg-id="france-top-14-rugby-provence-rugby-usap-perpignan-2026-06-14-19-00" group-title="France Top 14",Provence Rugby vs Usap Perpignan (Canal+)
+https://s2.kora.st/channel?id=50
+#EXTINF:-1 tvg-id="pdc-darts-pdc-world-cup-of-darts-2026-06-14-14-00" group-title="PDC",PDC World Cup of Darts (TV3 Max)
+https://s2.kora.st/channel?id=68
+#EXTINF:-1 tvg-id="pdc-darts-pdc-world-cup-of-darts-2026-06-14-20-00" group-title="PDC",PDC World Cup of Darts (TV3 Max)
+https://s2.kora.st/channel?id=68
+#EXTINF:-1 tvg-id="afl-australian-football-greater-western-sydney-giants-st-kilda-saints-2026-06-14-08-15" group-title="AFL",Greater Western Sydney Giants vs St. Kilda Saints (Fox Sports 2)
+https://s2.kora.st/channel?id=82
+#EXTINF:-1 tvg-id="afl-australian-football-brisbane-lions-richmond-tigers-2026-06-14-06-10" group-title="AFL",Brisbane Lions vs Richmond Tigers (Fox Soccer Plus)
+https://s2.kora.st/channel?id=83
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="326" tvg-logo="https://i.ibb.co/39Nz2wgJ/stalker.png" group-title="",BEIN SPORT 1
 http://max4kk-us-rkdyiptv.wasmer.app/play.php?id=326
 
